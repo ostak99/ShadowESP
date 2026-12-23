@@ -1,1 +1,22 @@
-
+{
+  "schemaVersion": 1,
+  "id": "shadowesp",
+  "version": "${version}",
+  "name": "ShadowESP",
+  "description": "A Fabric client-side utility mod.",
+  "authors": [
+    "ShadowESP"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.shadowesp.ShadowESP"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
